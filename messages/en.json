@@ -1,0 +1,99 @@
+{
+  "Nav": {
+    "archive": "Archive",
+    "about": "About",
+    "today": "Today",
+    "languageLabel": "EN"
+  },
+  "LanguageSwitcher": {
+    "zh": "中文",
+    "en": "EN"
+  },
+  "Home": {
+    "previousCurations": "Previous Curations",
+    "viewArchive": "View Archive",
+    "viewArchiveAria": "View full archive of previous curations"
+  },
+  "Synopsis": {
+    "title": "Synopsis",
+    "noOverview": "No synopsis available.",
+    "taglineLabel": "Tagline"
+  },
+  "Metadata": {
+    "title": "Metadata",
+    "director": "Director",
+    "cast": "Cast",
+    "genre": "Genre",
+    "rating": "IMDb Rating",
+    "releaseDate": "Release Date",
+    "runtime": "Runtime",
+    "minutes": "min",
+    "unknown": "Unknown"
+  },
+  "Archive": {
+    "title": "Previous Curations",
+    "subtitle": "Browse the archive of daily curated films."
+  },
+  "MovieDetail": {
+    "backToToday": "Back to Today",
+    "cast": "Cast",
+    "crew": "Crew",
+    "directedBy": "Directed by",
+    "notFound": "Movie not found.",
+    "runtime": "Runtime",
+    "minutes": "min"
+  },
+  "ExternalLinks": {
+    "title": "External Links",
+    "imdb": "IMDb",
+    "letterboxd": "Letterboxd",
+    "kino": "Movie Details"
+  },
+  "Share": {
+    "saveImage": "Save Image",
+    "saving": "Generating…",
+    "failed": "Failed to generate. Please try again."
+  },
+  "Footer": {
+    "rights": "© 2024 DayFlick. Curated for the intellectual explorer.",
+    "privacyPolicy": "Privacy Policy",
+    "rssFeed": "RSS Feed"
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "subtitle": "DayFlick respects your privacy. This is a read-only, account-free website that does not collect any personal information.",
+    "dataCollection": {
+      "title": "What We Collect",
+      "body": "Nothing. DayFlick has no account system and does not ask you to enter any personal information. Browsing the site leaves no personally identifiable record."
+    },
+    "cookies": {
+      "title": "Cookies & Local Storage",
+      "body": "The site uses a single cookie (NEXT_LOCALE) to remember your language preference (Chinese or English), valid for one year. This cookie contains no identity information and can be cleared at any time via your browser's data controls."
+    },
+    "thirdParty": {
+      "title": "Third-Party Data Sources",
+      "body": "Movie information (details, posters, cast & crew) is fetched from TMDB (The Movie Database). TMDB may have its own data practices — please visit their website to learn more. All images and metadata remain the property of their respective copyright holders."
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "If you have any questions about this privacy policy, reach us via the Issues page of our GitHub repository:",
+      "link": "https://github.com/wes383/dayflick/issues"
+    }
+  },
+  "Loading": {
+    "loading": "Loading…"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "An error occurred while loading the page. Please try again later.",
+    "retry": "Retry"
+  },
+  "MetadataValue": {
+    "ratingSuffix": "/ 10",
+    "yearSuffix": ""
+  },
+  "DateFormat": {
+    "long": "MMMM d, yyyy",
+    "short": "yyyy-MM-dd"
+  }
+}
